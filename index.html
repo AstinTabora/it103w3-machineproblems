@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Problems - Combined</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- MENU -->
+    <section id="screenMenu" class="screen active">
+      <h1>Astin Tabora - Machine Problems</h1>
+      <p>Select a program to run.</p>
+
+      <div class="row">
+        <button id="btnGoEmail" type="button">MP5: EmailCheck</button>
+        <button id="btnGoReplace" type="button">MP3: ReplaceWord</button>
+      </div>
+    </section>
+
+    <!-- MP5: EMAIL CHECK -->
+    <section id="screenEmail" class="screen">
+      <div class="topbar">
+        <button class="btnGhost" id="btnBackFromEmail" type="button">← Menu</button>
+        <div class="titleWrap">
+          <h1>MP5: EmailCheck</h1>
+          <p>Check if the input is a valid email (must contain @).</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <input type="text" id="emailInput" placeholder="Enter email..." />
+        <button id="btnCheckEmail" type="button">Check Email</button>
+      </div>
+
+      <div id="emailResult" class="resultBox"></div>
+    </section>
+
+    <!-- MP3: REPLACE WORD -->
+    <section id="screenReplace" class="screen">
+      <div class="topbar">
+        <button class="btnGhost" id="btnBackFromReplace" type="button">← Menu</button>
+        <div class="titleWrap">
+          <h1>MP3: ReplaceWord</h1>
+          <p>Replace the first occurrence of a word in a sentence.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <input type="text" id="txtSentence" placeholder="Enter sentence" />
+        <input type="text" id="txtFind" placeholder="Word to replace" />
+        <input type="text" id="txtReplace" placeholder="Replacement word" />
+        <button id="btnReplaceWord" type="button">Replace</button>
+      </div>
+
+      <div id="replaceResult" class="resultBox"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
